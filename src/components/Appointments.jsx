@@ -1,21 +1,4 @@
-import { useState } from "react";
 
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-  faFileAlt,
-  faUser,
-  faSignOutAlt,
-  faChevronLeft,
-  faBars,
-  faCog,
-  faComments,
-  faSearch,
-  faCalendarCheck,
-  faReceipt,
-  faFileMedical,
-} from "@fortawesome/free-solid-svg-icons";
-
-import { Link } from "react-router-dom";
 
 const Appointments = () => {
   

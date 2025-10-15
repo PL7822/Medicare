@@ -5,8 +5,7 @@
 
 import { useState } from "react";
 
-import React, { useEffect, useRef } from "react";
-import Scrollbar from "smooth-scrollbar";
+
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
@@ -24,7 +23,6 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 
 import { Link, Outlet } from "react-router-dom";
-import Profile from "./Profile";
 
 import Main from "./Main";
 
